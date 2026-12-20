@@ -1,0 +1,6 @@
+{
+  "name": "BackSynck",
+  "description": "Gestor de copias de seguridad automáticas en la nube y dispositivos locales con cifrado extremo a extremo AES-256, autenticación local y panel de control en tiempo real.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
